@@ -1,3 +1,51 @@
-.DS_Store
+# Local-only material and nested repositories
+/local/
+
+# Emacs backups, auto-saves, and compiled Lisp
+*~
+\#*#
+.#*
+*.elc
+auto-save-list/
+
+# Org-mode and LaTeX generated artifacts
+_minted*/
+ltximg/
+*.dvi
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+
+# Scratch-code binaries and build outputs
+a.out
+*.o
+*.obj
+*.so
+*.dylib
+*.a
+*.exe
+*.dSYM/
+build/
+
+# Python environments and bytecode
+__pycache__/
+*.py[cod]
+.venv/
+
+# Nix environments and build links
 .direnv/
 result
+result-*
+
+# macOS metadata
+.DS_Store
+
+# Large datasets, archives, and raw media
+*.bin
+*.tar.gz
+*.zip
+*.mp4
+*.mov
